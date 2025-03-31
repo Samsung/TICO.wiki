@@ -20,7 +20,7 @@ You should use your real name and email address in the format below:
 
 > TICO-DCO-1.0-Signed-off-by: Random O Developer random@developer.example.org
 
-### How to add DCO every single commit automatically.
+### How to add DCO every single commit automatically
 
 It is easy to forget adding DCO end of every commit message. Fortunately there is a nice way to do it automatically. Once you've cloned the repository into your local machine, you can add `prepare-commit-msg` hook in .git/hooks directory like this:
 
@@ -50,7 +50,7 @@ if ! grep "Signed-off-by:" ${COMMIT_MSG_FILE}; then
 fi
 ```
 
-### How to add `TICO-DCO-1.0-` prefix to `signed-off-by` line automatically.
+### How to add `TICO-DCO-1.0-` prefix to `signed-off-by` line automatically
 
 You may want to add `TICO-DCO-1.0-` prefix to `signed-off-by` line when you use signedoff option (`git commit -s`). You can add `prepare-commit-msg` hook in .git/hooks directory like this:
 
